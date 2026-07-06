@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Divyanshi Namdev</h1>
+<h1 align="center">Hi, I'm Divyanshi Namdev</h1>
 <h3 align="center">AI/ML Engineer Intern · Building production RAG & LLM systems</h3>
 
 <p align="center">
@@ -9,7 +9,7 @@
 
 ---
 
-### 💫 About Me
+### About Me
 
 - 🏢 **AI/ML Engineer Intern** @ NimbusNext AITech — shipping features on a 10+ service enterprise RAG platform
 - 🔧 Comfortable owning features end-to-end: design → code → tests → deploy
@@ -17,7 +17,7 @@
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
@@ -34,7 +34,7 @@
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 
 | Project | Stack | Highlight |
 |---|---|---|
@@ -45,16 +45,3 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=divyanshi2929&show_icons=true&theme=dark&hide_border=true&hide=issues" height="150"/>
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyanshi2929&layout=compact&theme=dark&hide_border=true" height="150"/>
-</p>
-
----
-
-<p align="center">
-  <em>Open to collaborations on LLM, RAG, and AI backend projects · she/her</em>
-</p>
