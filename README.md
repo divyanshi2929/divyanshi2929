@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Divyanshi Namdev</h1>
-<h3 align="center">AI/ML Engineer Intern · Building production RAG & LLM systems</h3>
+<h3 align="center">AI/ML Engineer · Building production RAG & LLM systems</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/divyanshi-n-39308b260/" target="_blank">
